@@ -26,3 +26,13 @@ This implementation uses **FastAPI** to serve the trained ML model via REST APIs
 ---
 
 ## 📂 Project Structure
+
+SMS-Spam-Detection/
+├── data/ # Dataset (spam.csv or similar)
+├── notebooks/ # Jupyter notebooks for experiments
+├── app/
+│ ├── main.py # FastAPI app entrypoint
+│ ├── model.pkl # Trained ML model
+│ ├── vectorizer.pkl # TF-IDF vectorizer
+├── requirements.txt # Dependencies
+└── README.md # Documentation
